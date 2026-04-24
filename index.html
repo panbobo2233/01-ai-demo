@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>员工用车</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部日期 -->
+        <header class="header">
+            <h1>员工用车</h1>
+            <div class="date" id="currentDate"></div>
+        </header>
+
+        <!-- 主要内容 -->
+        <main class="main">
+            <!-- 因公外出用车模块 -->
+            <section class="car-usage-section">
+                <h2>因公外出用车</h2>
+                <p class="hint">适用于市区日常公务出行(流程经直属上级审批，公出时间内)</p>
+                <div class="button-group">
+                    <button class="btn primary-btn">发起申请</button>
+                    <button class="btn secondary-btn">现在用车</button>
+                </div>
+            </section>
+
+            <!-- 记录入口 -->
+            <section class="records-section">
+                <h2>记录查询</h2>
+                <div class="record-links">
+                    <a href="#" class="record-link">
+                        <span class="link-icon">📋</span>
+                        <span>用车申请记录</span>
+                        <span class="arrow">→</span>
+                    </a>
+                    <a href="#" class="record-link">
+                        <span class="link-icon">🗺️</span>
+                        <span>行程记录</span>
+                        <span class="arrow">→</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 温馨提示 -->
+            <section class="tips-section">
+                <h2>温馨提示</h2>
+                <ul class="tips-list">
+                    <li>1. 因公外出用车需要提前发起申请，完成审批后系统约30秒推送至第三方用车平台；</li>
+                    <li>2. 第三方用车平台仅展示已完成且日期生效的审批单。</li>
+                </ul>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
